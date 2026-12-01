@@ -33,7 +33,11 @@ All times are UTC. A few server-side columns are stored in Hong Kong time (UTC+8
 
 ## Policy
 
-Default policy with Threat Hunting switched on. Linux written-file records (File Creation, File Size) additionally need Malware Protection on. WIN-LAB-1 and WIN-LAB-3 also run Sysmon; rows whose record came from Sysmon or the Windows event logs are proposed as *Via EventLogs*.
+Default policy with Threat Hunting switched on. Linux written-file records (File Creation, File Size) additionally need Malware Protection on. All three Windows lab machines also run Sysmon; rows whose record came from Sysmon or the Windows event logs are proposed as *Via EventLogs*.
+
+## Which collector produced a record
+
+Records the agent collects itself carry `extra.source` or `detail.source`: `etw` means the agent's own ETW session saw it; `etw,sysmon` means the agent's session saw it and the matching Sysmon event was merged in. Records read from Sysmon or the Windows event logs have no `source` field, carry the Windows `event_id`, or say so on the row; those rows are proposed as *Via EventLogs*.
 
 ## Grading
 

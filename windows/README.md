@@ -7,7 +7,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](https://git
 | [Process Creation](#process-creation) | Yes | WIN-LAB-1 | 2026-11-30 13:33:27.383 |
 | [Process Termination](#process-termination) | Yes | WIN-LAB-1 | 2026-11-30 13:33:29.434 |
 | [Process Access](#process-access) | Via EventLogs | WIN-LAB-1 | 2026-11-30 12:53:08.990 |
-| [Image/Library Loaded](#image-library-loaded) | Yes | WIN-LAB-1 | 2026-11-30 13:33:27.438 |
+| [Image/Library Loaded](#imagelibrary-loaded) | Yes | WIN-LAB-1 | 2026-11-30 13:33:27.438 |
 | [Remote Thread Creation](#remote-thread-creation) | Via EventLogs | WIN-LAB-1 | 2026-11-29 09:28:39.228 |
 | [Process Tampering Activity](#process-tampering-activity) | Via EventLogs | WIN-LAB-2 | 2026-11-30 01:36:40.568 |
 | [File Creation](#file-creation) | Partially | WIN-LAB-1 | 2026-11-30 13:33:29.440 |
@@ -25,9 +25,9 @@ All times UTC. Every row links to its sanitized raw record in [raw/](https://git
 | [MD5](#md5) | Via EventLogs | WIN-LAB-1 | 2026-11-30 13:33:27.383 |
 | [SHA](#sha) | Yes | WIN-LAB-1 | 2026-11-30 13:33:27.383 |
 | [IMPHASH](#imphash) | Via EventLogs | WIN-LAB-1 | 2026-11-30 13:33:27.383 |
-| [Key/Value Creation](#key-value-creation) | Yes | WIN-LAB-1 | 2026-11-30 13:33:29.458 |
-| [Key/Value Modification](#key-value-modification) | Yes | WIN-LAB-1 | 2026-11-30 13:33:29.463 |
-| [Key/Value Deletion](#key-value-deletion) | Yes | WIN-LAB-1 | 2026-11-30 13:33:29.464 |
+| [Key/Value Creation](#keyvalue-creation) | Yes | WIN-LAB-1 | 2026-11-30 13:33:29.458 |
+| [Key/Value Modification](#keyvalue-modification) | Yes | WIN-LAB-1 | 2026-11-30 13:33:29.463 |
+| [Key/Value Deletion](#keyvalue-deletion) | Yes | WIN-LAB-1 | 2026-11-30 13:33:29.464 |
 | [Scheduled Task Creation](#scheduled-task-creation) | Yes | WIN-LAB-1 | 2026-11-30 13:33:30.002 |
 | [Scheduled Task Modification](#scheduled-task-modification) | Yes | WIN-LAB-1 | 2026-11-30 13:33:30.001 |
 | [Scheduled Task Deletion](#scheduled-task-deletion) | Yes | WIN-LAB-1 | 2026-11-30 13:33:30.603 |
@@ -76,7 +76,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](https://git
 | Table (raw export) | `hunt_process_launch` — [process-creation.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/process-creation.json) |
 | Portal query | Search › WIN-LAB-1 › Process launches › window 2026-11-30 13:28 – 13:43 UTC |
 | Time to searchable | 71 s |
-| Observed fields | `image` = `"C:\\Program Files\\WindowsApps\\Microsoft.WindowsNotepad_11.2609.11.0_x64__8wekyb3d8bbwe\\Notepad\\Notepad.exe"`<br>`command_line` = `"\"C:\\Windows\\system32\\notepad.exe\""`<br>`sha256` = `"9e72114b5cc0a587cea8a8336f15b17fe321bd026fb96a12aa6ac4ab6f52065c"`<br>`md5` = `"a30943e4ae325e084793e580a6ed0552"`<br>`account` = `"WIN-LAB-1\\labuser"` |
+| Observed fields | `image` = `"C:\\Program Files\\WindowsApps\\Microsoft.WindowsNotepad_11.2609.11.0_x64__8wekyb3d8bbwe\\Notepad\\Notepad.exe"`<br>`command_line` = `"\"C:\\Windows\\system32\\notepad.exe\""`<br>`sha256` = `"9e72114b5cc0a587cea8a8336f15b17fe321bd026fb96a12aa6ac4ab6f52065c"`<br>`parent_image` = `"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"`<br>`account` = `"WIN-LAB-1\\labuser"`<br>`extra.source` = `"etw,sysmon"` |
 | Rationale | Every start comes from the agent's own kernel trace; Sysmon 1, when installed, is only merged in (source field). |
 
 ### Process Termination
@@ -178,8 +178,8 @@ All times UTC. Every row links to its sanitized raw record in [raw/](https://git
 | Table (raw export) | `hunt_file_written` — [file-creation.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/file-creation.json) |
 | Portal query | Search › WIN-LAB-1 › Files written › window 2026-11-30 13:28 – 13:43 UTC |
 | Time to searchable | 69 s |
-| Observed fields | `path` = `"C:\\Users\\labuser\\Documents\\edrtest\\edrtest.ps1"`<br>`writer` = `"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"`<br>`writer_command_line` = `"powershell  -NoProfile -ExecutionPolicy Bypass -File C:\\csq\\edrtest.ps1"` |
-| Rationale | Programs, scripts and archives only (the same kinds Sysmon 11 is usually configured for); other file types are not recorded. |
+| Observed fields | `path` = `"C:\\Users\\labuser\\Documents\\edrtest\\edrtest.ps1"`<br>`writer` = `"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"`<br>`writer_command_line` = `"powershell  -NoProfile -ExecutionPolicy Bypass -File C:\\csq\\edrtest.ps1"`<br>`extra.source` = `"etw,sysmon"`<br>`extra.hash_skipped` = `"deleted"` |
+| Rationale | Programs, scripts and archives only (the same kinds Sysmon 11 is usually configured for); other file types are not recorded. No hash here because the test script renamed and deleted the file within a second (extra.hash_skipped = deleted). |
 
 ### File Deletion
 
@@ -246,7 +246,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](https://git
 | Table (raw export) | `hunt_event` — [local-account-modification.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/local-account-modification.json) |
 | Portal query | Search › WIN-LAB-1 › Activity › account_change › window 2026-11-30 14:56 – 15:11 UTC |
 | Time to searchable | 122 s |
-| Observed fields | `action` = `"changed"`<br>`subject` = `"rid 1036"` |
+| Observed fields | `action` = `"changed"`<br>`subject` = `"rid 1036"`<br>`image` = `"C:\\Windows\\System32\\lsass.exe"`<br>`detail.source` = `"etw"` |
 | Rationale | Names the account by RID only; one record per account per hour. |
 
 ### Local Account Deletion
@@ -365,8 +365,8 @@ All times UTC. Every row links to its sanitized raw record in [raw/](https://git
 | Table (raw export) | `hunt_file_written` — [file-downloaded.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/file-downloaded.json) |
 | Portal query | Search › WIN-LAB-1 › Files written › window 2026-11-30 14:56 – 15:11 UTC |
 | Time to searchable | 140 s |
-| Observed fields | `path` = `"C:\\Users\\labuser\\Downloads\\7zr.exe"`<br>`sha256` = `"256feca8e274e5da655e2a284fabafd9f554365eb164862089dacd4e8276d282"`<br>`zone_id` = `"3"`<br>`origin_url` = `"https://www.7-zip.org/a/7zr.exe"` |
-| Rationale | A browser download becomes a written-file record with the zone, source URL and referrer. |
+| Observed fields | `path` = `"C:\\Users\\labuser\\Downloads\\7zr.exe"`<br>`sha256` = `"256feca8e274e5da655e2a284fabafd9f554365eb164862089dacd4e8276d282"`<br>`size` = `602624`<br>`zone_id` = `"3"`<br>`origin_url` = `"https://www.7-zip.org/a/7zr.exe"`<br>`extra.source` = `"etw"` |
+| Rationale | A browser download becomes a written-file record with SHA-256, size, the Mark-of-the-Web zone and the source URL (the referrer too when the browser stores one; Edge did not for this file). |
 
 ### MD5
 
@@ -382,7 +382,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](https://git
 | Table (raw export) | `hunt_process_launch` — [md5.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/md5.json) |
 | Portal query | Search › WIN-LAB-1 › Process launches › window 2026-11-30 13:28 – 13:43 UTC |
 | Time to searchable | 71 s |
-| Observed fields | `md5` = `"a30943e4ae325e084793e580a6ed0552"` |
+| Observed fields | `md5` = `"a30943e4ae325e084793e580a6ed0552"`<br>`extra.source` = `"etw,sysmon"` |
 | Rationale | On this machine the MD5 came with the Sysmon record, so graded from the log. |
 
 ### SHA
@@ -671,7 +671,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](https://git
 | Table (raw export) | `hunt_event` — [group-policy-modification.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/group-policy-modification.json) |
 | Portal query | Search › WIN-LAB-3 › Activity › gpo_change › window 2026-11-27 13:37 – 13:52 UTC |
 | Time to searchable | 631 s |
-| Observed fields | `subject` = `"local_policy_file all"`<br>`detail` = `{"scope": "all", "detail": "C:\\Windows\\system32\\GroupPolicy\\gpt.ini", "source": "local_policy_file"}` |
+| Observed fields | `subject` = `"local_policy_file all"`<br>`body` = `"C:\\Windows\\system32\\GroupPolicy\\gpt.ini"`<br>`detail.source` = `"local_policy_file"` |
 | Rationale | Local policy file changes and domain policy applied; not every policy setting is named. |
 
 ### Volume Shadow Copy Deletion

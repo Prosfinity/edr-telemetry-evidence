@@ -308,7 +308,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](https://git
 | Table (raw export) | `hunt_event` — [driver-load.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/linux/raw/driver-load.json) |
 | Portal query | Search › LIN-ROCKY10-ARM › Activity › driver_load › window 2026-11-30 13:56 – 14:11 UTC |
 | Time to searchable | 189 s |
-| Observed fields | `subject` = `"dummy"` |
+| Observed fields | `subject` = `"dummy"`<br>`detail.name` = `"dummy"` |
 | Rationale | Read from the audit log. |
 
 ### eBPF Event
