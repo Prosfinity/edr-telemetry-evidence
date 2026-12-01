@@ -1,0 +1,20 @@
+{
+  "id": 170978,
+  "endpoint": "WIN-LAB-1",
+  "at": "2026-11-30 13:33:29.434000",
+  "kind": "process_end",
+  "action": null,
+  "subject": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsNotepad_11.2609.11.0_x64__8wekyb3d8bbwe\\Notepad\\Notepad.exe",
+  "body": null,
+  "account": null,
+  "image": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsNotepad_11.2609.11.0_x64__8wekyb3d8bbwe\\Notepad\\Notepad.exe",
+  "pid": "5032",
+  "sha256": null,
+  "redacted": false,
+  "detail": {
+    "source": "etw",
+    "exit_code": 4294967295,
+    "process_start_time": "2026-11-30T13:33:27.383Z"
+  },
+  "received_at": "2026-11-30 13:34:38.568953"
+}

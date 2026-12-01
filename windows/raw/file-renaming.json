@@ -1,0 +1,21 @@
+{
+  "id": 171007,
+  "endpoint": "WIN-LAB-1",
+  "at": "2026-11-30 13:33:30.426000",
+  "kind": "file_rename",
+  "action": null,
+  "subject": "C:\\Users\\labuser\\Documents\\edrtest\\edrtest2.ps1",
+  "body": "C:\\Users\\labuser\\Documents\\edrtest\\edrtest.ps1",
+  "account": null,
+  "image": null,
+  "pid": null,
+  "sha256": null,
+  "redacted": false,
+  "detail": {
+    "moved": false,
+    "new_path": "C:\\Users\\labuser\\Documents\\edrtest\\edrtest2.ps1",
+    "old_path": "C:\\Users\\labuser\\Documents\\edrtest\\edrtest.ps1",
+    "extension_changed": false
+  },
+  "received_at": "2026-11-30 13:34:38.568953"
+}

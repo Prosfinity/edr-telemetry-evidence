@@ -1,0 +1,20 @@
+{
+  "id": 170856,
+  "endpoint": "WIN-LAB-1",
+  "at": "2026-11-30 13:33:27.438000",
+  "kind": "image_load",
+  "action": null,
+  "subject": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.2_2.7.0.0_x64__8wekyb3d8bbwe\\Microsoft.UI.Windowing.Core.dll",
+  "body": null,
+  "account": null,
+  "image": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsNotepad_11.2609.11.0_x64__8wekyb3d8bbwe\\Notepad\\Notepad.exe",
+  "pid": "5032",
+  "sha256": null,
+  "redacted": false,
+  "detail": {
+    "path": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.2_2.7.0.0_x64__8wekyb3d8bbwe\\Microsoft.UI.Windowing.Core.dll",
+    "size": 638976,
+    "source": "etw"
+  },
+  "received_at": "2026-11-30 13:33:28.740737"
+}

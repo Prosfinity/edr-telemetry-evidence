@@ -1,0 +1,19 @@
+{
+  "id": 89252,
+  "endpoint": "WIN-LAB-1",
+  "at": "2026-11-29 09:28:39.228000",
+  "kind": "remote_thread",
+  "action": null,
+  "subject": "<unknown process>",
+  "body": null,
+  "account": "WIN-LAB-1\\labuser",
+  "image": "C:\\Program Files\\OpenSSH\\sshd-session.exe",
+  "pid": "932",
+  "sha256": null,
+  "redacted": false,
+  "detail": {
+    "target_pid": 11408,
+    "target_image": "<unknown process>"
+  },
+  "received_at": "2026-11-29 09:28:52.280822"
+}

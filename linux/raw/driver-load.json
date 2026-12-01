@@ -1,0 +1,18 @@
+{
+  "id": 172553,
+  "endpoint": "LIN-ROCKY10-ARM",
+  "at": "2026-11-30 14:01:00.133000",
+  "kind": "driver_load",
+  "action": null,
+  "subject": "dummy",
+  "body": null,
+  "account": null,
+  "image": null,
+  "pid": null,
+  "sha256": null,
+  "redacted": false,
+  "detail": {
+    "name": "dummy"
+  },
+  "received_at": "2026-11-30 14:04:08.949918"
+}

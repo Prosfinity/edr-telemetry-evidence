@@ -1,0 +1,18 @@
+{
+  "id": 159967,
+  "endpoint": "LIN-ROCKY10-ARM",
+  "at": "2026-11-30 12:28:29.880000",
+  "kind": "dns_query",
+  "action": null,
+  "subject": "example.org",
+  "body": "104.20.26.136, 172.66.157.237",
+  "account": null,
+  "image": null,
+  "pid": null,
+  "sha256": null,
+  "redacted": false,
+  "detail": {
+    "query_name": "example.org"
+  },
+  "received_at": "2026-11-30 12:28:38.599942"
+}

@@ -1,0 +1,20 @@
+{
+  "id": 165648,
+  "endpoint": "LIN-ROCKY10-ARM",
+  "at": "2026-11-30 12:54:06.872000",
+  "kind": "account_change",
+  "action": "created",
+  "subject": "edrtest03",
+  "body": null,
+  "account": "edrtest03",
+  "image": "/usr/sbin/useradd",
+  "pid": null,
+  "sha256": null,
+  "redacted": false,
+  "detail": {
+    "account": "edrtest03",
+    "by_user": "labuser",
+    "audit_type": "ADD_USER"
+  },
+  "received_at": "2026-11-30 12:55:29.989371"
+}

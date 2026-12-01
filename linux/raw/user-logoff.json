@@ -1,0 +1,20 @@
+{
+  "id": 794,
+  "endpoint": "LIN-DEBIAN12",
+  "at": "2026-11-29 04:51:25.828000",
+  "os": "linux",
+  "event_id": 4634,
+  "operation": "logoff",
+  "kind": "ssh",
+  "account": "labuser",
+  "by_account": null,
+  "source_address": "10.5.0.2",
+  "source_port": null,
+  "workstation": null,
+  "target_server": null,
+  "process": "/usr/sbin/sshd",
+  "terminal": null,
+  "count": 1,
+  "extra": null,
+  "received_at": "2026-11-29 04:51:50.505721"
+}

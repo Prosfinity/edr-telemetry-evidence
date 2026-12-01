@@ -1,0 +1,23 @@
+{
+  "id": 45073,
+  "endpoint": "WIN-LAB-1",
+  "at": "2026-11-30 13:33:29.440000",
+  "path": "C:\\Users\\labuser\\Documents\\edrtest\\edrtest.ps1",
+  "file_name": "edrtest.ps1",
+  "sha256": null,
+  "size": null,
+  "writer": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+  "writer_pid": 3572,
+  "writer_command_line": "powershell  -NoProfile -ExecutionPolicy Bypass -File C:\\csq\\edrtest.ps1",
+  "zone_id": null,
+  "origin_url": null,
+  "referrer_url": null,
+  "origin_host": null,
+  "redacted": false,
+  "extra": {
+    "source": "etw,sysmon",
+    "true_type": null,
+    "hash_skipped": "deleted"
+  },
+  "received_at": "2026-11-30 13:34:38.568953"
+}

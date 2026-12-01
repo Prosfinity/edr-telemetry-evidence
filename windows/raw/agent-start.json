@@ -1,0 +1,9 @@
+{
+  "id": 2245,
+  "endpoint": "WIN-LAB-1",
+  "event": "update",
+  "reason": "done",
+  "detail": "2.2.156 -> 2.2.157",
+  "occurred_at": "2026-11-30T14:39:40+00:00",
+  "received_at": "2026-11-30 14:39:40.420"
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "id": 2242,
+    "endpoint": "WIN-LAB-2",
+    "event": "tamper",
+    "reason": "token-accepted",
+    "detail": "action=uninstall jti=<redacted> exp=<redacted>",
+    "occurred_at": "2026-11-30T13:55:51+00:00",
+    "received_at": "2026-11-30 13:55:51.943"
+  },
+  {
+    "id": 2243,
+    "endpoint": "WIN-LAB-2",
+    "event": "stopped",
+    "reason": "maintenance",
+    "detail": null,
+    "occurred_at": "2026-11-30T13:55:52+00:00",
+    "received_at": "2026-11-30 13:55:52.386"
+  }
+]

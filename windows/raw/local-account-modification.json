@@ -1,0 +1,20 @@
+{
+  "id": 176321,
+  "endpoint": "WIN-LAB-1",
+  "at": "2026-11-30 15:01:24.157000",
+  "kind": "account_change",
+  "action": "changed",
+  "subject": "rid 1036",
+  "body": null,
+  "account": "rid 1036",
+  "image": "C:\\Windows\\System32\\lsass.exe",
+  "pid": "796",
+  "sha256": null,
+  "redacted": false,
+  "detail": {
+    "source": "etw",
+    "account": "rid 1036",
+    "by_user": "NT AUTHORITY\\SYSTEM"
+  },
+  "received_at": "2026-11-30 15:03:26.599290"
+}

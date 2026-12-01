@@ -1,0 +1,19 @@
+{
+  "id": 138116,
+  "endpoint": "WIN-LAB-2",
+  "at": "2026-11-30 04:28:17.937000",
+  "kind": "driver_load",
+  "action": "loaded",
+  "subject": "C:\\Windows\\System32\\drivers\\filetrace.sys",
+  "body": null,
+  "account": null,
+  "image": null,
+  "pid": null,
+  "sha256": "68eb0d4eab9633988d8e2253865b8e42d7e3e8aeda3fe1d3da17e91f6f6339bf",
+  "redacted": false,
+  "detail": {
+    "path": "C:\\Windows\\System32\\drivers\\filetrace.sys",
+    "source": "etw"
+  },
+  "received_at": "2026-11-30 04:30:36.898279"
+}

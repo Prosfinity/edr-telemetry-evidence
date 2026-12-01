@@ -1,0 +1,20 @@
+{
+  "id": 50940,
+  "endpoint": "WIN-LAB-3",
+  "at": "2026-11-27 13:42:57.104000",
+  "kind": "gpo_change",
+  "action": null,
+  "subject": "local_policy_file all",
+  "body": "C:\\Windows\\system32\\GroupPolicy\\gpt.ini",
+  "account": null,
+  "image": null,
+  "pid": null,
+  "sha256": null,
+  "redacted": false,
+  "detail": {
+    "scope": "all",
+    "detail": "C:\\Windows\\system32\\GroupPolicy\\gpt.ini",
+    "source": "local_policy_file"
+  },
+  "received_at": "2026-11-27 13:53:28.306423"
+}

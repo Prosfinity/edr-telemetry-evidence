@@ -1,0 +1,20 @@
+[
+  {
+    "id": 2064,
+    "endpoint": "LIN-ALMA9",
+    "event": "stopped",
+    "reason": "maintenance",
+    "detail": null,
+    "occurred_at": "2026-11-26T10:30:54+00:00",
+    "received_at": "2026-11-26 10:30:54.534"
+  },
+  {
+    "id": 2070,
+    "endpoint": "LIN-ROCKY10-X64",
+    "event": "shutdown",
+    "reason": null,
+    "detail": null,
+    "occurred_at": "2026-11-26T11:02:11+00:00",
+    "received_at": "2026-11-26 11:02:12.440"
+  }
+]

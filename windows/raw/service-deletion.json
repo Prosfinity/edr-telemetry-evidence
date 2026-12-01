@@ -1,0 +1,19 @@
+{
+  "id": 171030,
+  "endpoint": "WIN-LAB-1",
+  "at": "2026-11-30 13:33:30.727000",
+  "kind": "registry",
+  "action": "delete",
+  "subject": "HKLM\\System\\CurrentControlSet\\Services\\EdrTelemetryTest",
+  "body": null,
+  "account": "NT AUTHORITY\\SYSTEM",
+  "image": "C:\\Windows\\System32\\services.exe",
+  "pid": "744",
+  "sha256": null,
+  "redacted": false,
+  "detail": {
+    "key": "HKLM\\System\\CurrentControlSet\\Services\\EdrTelemetryTest",
+    "source": "etw"
+  },
+  "received_at": "2026-11-30 13:34:38.568953"
+}

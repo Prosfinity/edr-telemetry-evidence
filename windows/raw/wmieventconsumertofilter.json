@@ -1,0 +1,22 @@
+{
+  "id": 138321,
+  "endpoint": "WIN-LAB-2",
+  "at": "2026-11-30 04:28:25.442000",
+  "kind": "wmi_event",
+  "action": "Created",
+  "subject": "CommandLineEventConsumer=\"ClaudeProbe1130\"",
+  "body": "Binding EventFilter: \ninstance of __EventFilter\n{\n\tCreatorSID = {1, 5, 0, 0, 0, 0, 0, 5, 21, 0, 0, 0, 227, 130, 11, 135, 34, 165, 128, 142, 3, 151, 53, 161, 232, 3, 0, 0};\n\tEventNamespace = \"root\\\\cimv2\";\n\tName = \"ClaudeProbe1130\";\n\tQuery = \"SELECT * FROM __InstanceModificationEvent WITHIN 600 WHERE TargetInstance ISA 'Win32_LocalTime' AND TargetInstance.Hour=25\";\n\tQueryLanguage = \"WQL\";\n};\nPerm. Consumer: \ninstance of CommandLineEventConsumer\n{\n\tCommandLineTemplate = \"cmd /c echo probe1130\";\n\tCreatorSID = {1, 5, 0, 0, 0, 0, 0, 5, 21, 0, 0, 0, 227, 130, 11, 135, 34, 165, 128, 142, 3, 151, 53, 161, 232, 3, 0, 0};\n\tName = \"ClaudeProbe1130\";\n};\n",
+  "account": null,
+  "image": null,
+  "pid": null,
+  "sha256": null,
+  "redacted": false,
+  "detail": {
+    "filter": "ClaudeProbe1130",
+    "source": "etw",
+    "consumer": "CommandLineEventConsumer=\"ClaudeProbe1130\"",
+    "wmi_kind": "binding",
+    "event_namespace": "//./root/subscription"
+  },
+  "received_at": "2026-11-30 04:30:36.898279"
+}

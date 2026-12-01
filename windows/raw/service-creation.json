@@ -1,0 +1,22 @@
+{
+  "id": 171043,
+  "endpoint": "WIN-LAB-1",
+  "at": "2026-11-30 13:33:30.612000",
+  "kind": "persistence_change",
+  "action": "added",
+  "subject": "EdrTelemetryTest",
+  "body": "C:\\Windows\\System32\\cmd.exe /c exit",
+  "account": "LocalSystem",
+  "image": null,
+  "pid": null,
+  "sha256": "1b16e4fd6dae8f1643da8c7c89fb03613406b87dcf48b8abdb1f9378c1add9af",
+  "redacted": false,
+  "detail": {
+    "name": "EdrTelemetryTest",
+    "path": "C:\\Windows\\System32\\cmd.exe",
+    "type": "service",
+    "account": "LocalSystem",
+    "signature_status": "unsigned"
+  },
+  "received_at": "2026-11-30 13:34:38.568953"
+}

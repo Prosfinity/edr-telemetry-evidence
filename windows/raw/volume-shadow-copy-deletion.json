@@ -1,0 +1,19 @@
+{
+  "id": 53095,
+  "endpoint": "WIN-LAB-3",
+  "at": "2026-11-27 15:20:12.119000",
+  "kind": "vss_delete",
+  "action": null,
+  "subject": "C:\\Windows\\System32\\vssadmin.exe",
+  "body": "vssadmin  delete shadows /shadow={00000000-0000-0000-0000-000000000000} /quiet",
+  "account": "WIN-LAB-3\\labuser2",
+  "image": "C:\\Windows\\System32\\vssadmin.exe",
+  "pid": "13256",
+  "sha256": null,
+  "redacted": false,
+  "detail": {
+    "method": "vssadmin",
+    "parent_image": "C:\\Windows\\System32\\cmd.exe"
+  },
+  "received_at": "2026-11-27 15:49:14.837541"
+}

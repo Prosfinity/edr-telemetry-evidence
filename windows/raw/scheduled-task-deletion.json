@@ -1,0 +1,19 @@
+{
+  "id": 171016,
+  "endpoint": "WIN-LAB-1",
+  "at": "2026-11-30 13:33:30.603000",
+  "kind": "registry",
+  "action": "delete",
+  "subject": "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Schedule\\TaskCache\\Tree\\EdrTelemetryTest",
+  "body": null,
+  "account": "NT AUTHORITY\\SYSTEM",
+  "image": "C:\\Windows\\System32\\svchost.exe",
+  "pid": "1272",
+  "sha256": null,
+  "redacted": false,
+  "detail": {
+    "key": "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Schedule\\TaskCache\\Tree\\EdrTelemetryTest",
+    "source": "etw"
+  },
+  "received_at": "2026-11-30 13:34:38.568953"
+}

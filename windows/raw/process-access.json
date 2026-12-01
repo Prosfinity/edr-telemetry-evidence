@@ -1,0 +1,19 @@
+{
+  "id": 165591,
+  "endpoint": "WIN-LAB-1",
+  "at": "2026-11-30 12:53:08.990000",
+  "kind": "process_access",
+  "action": null,
+  "subject": "C:\\Windows\\system32\\schtasks.exe",
+  "body": null,
+  "account": "WIN-LAB-1\\labuser",
+  "image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+  "pid": "12648",
+  "sha256": null,
+  "redacted": false,
+  "detail": {
+    "access": "0x1fffff",
+    "target_image": "C:\\Windows\\system32\\schtasks.exe"
+  },
+  "received_at": "2026-11-30 12:54:04.523395"
+}

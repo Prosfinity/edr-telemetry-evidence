@@ -1,0 +1,22 @@
+{
+  "id": 170980,
+  "endpoint": "WIN-LAB-1",
+  "at": "2026-11-30 13:33:29.455000",
+  "kind": "file_delete",
+  "action": null,
+  "subject": "C:\\Users\\labuser\\Documents\\edrtest\\edrtest2.ps1",
+  "body": null,
+  "account": "WIN-LAB-1\\labuser",
+  "image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+  "pid": "3572",
+  "sha256": "34749795233a782f33110d04e1e22fc2f2209a81b3f74a47240763f0b595bc48",
+  "redacted": false,
+  "detail": {
+    "md5": "6c39db45ae760ef1d83eeca1a870877f",
+    "source": "etw,sysmon",
+    "archived": false,
+    "is_executable": true,
+    "target_filename": "C:\\Users\\labuser\\Documents\\edrtest\\edrtest2.ps1"
+  },
+  "received_at": "2026-11-30 13:34:38.568953"
+}

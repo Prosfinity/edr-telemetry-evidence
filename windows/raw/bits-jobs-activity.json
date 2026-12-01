@@ -1,0 +1,19 @@
+{
+  "id": 157042,
+  "endpoint": "WIN-LAB-2",
+  "at": "2026-11-30 11:35:56.489000",
+  "kind": "bits_job",
+  "action": "created",
+  "subject": "PreSignInSettingsConfigJSON",
+  "body": "C:\\Program Files\\Microsoft OneDrive\\OneDriveStandaloneUpdater.exe",
+  "account": "NT AUTHORITY\\SYSTEM",
+  "image": "C:\\Program Files\\Microsoft OneDrive\\OneDriveStandaloneUpdater.exe",
+  "pid": "28204",
+  "sha256": null,
+  "redacted": false,
+  "detail": {
+    "name": "PreSignInSettingsConfigJSON",
+    "job_id": "3105cd73-bd82-4e67-af63-733185f96671"
+  },
+  "received_at": "2026-11-30 11:37:20.960819"
+}

@@ -1,0 +1,20 @@
+{
+  "id": 52478,
+  "endpoint": "LIN-ALMA9",
+  "at": "2026-11-27 14:33:45.186000",
+  "kind": "process_access",
+  "action": null,
+  "subject": "",
+  "body": null,
+  "account": "root",
+  "image": "/usr/bin/python3.9",
+  "pid": "1423929",
+  "sha256": null,
+  "redacted": false,
+  "detail": {
+    "access": "ptrace_attach",
+    "login_user": "labuser",
+    "target_pid": 1423935
+  },
+  "received_at": "2026-11-27 14:36:23.834073"
+}

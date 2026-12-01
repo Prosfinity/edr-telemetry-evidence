@@ -1,0 +1,21 @@
+{
+  "id": 171047,
+  "endpoint": "WIN-LAB-1",
+  "at": "2026-11-30 13:33:30.612000",
+  "kind": "registry",
+  "action": "set",
+  "subject": "HKLM\\System\\CurrentControlSet\\Services\\EdrTelemetryTest\\Start",
+  "body": "DWORD (0x00000003)",
+  "account": "NT AUTHORITY\\SYSTEM",
+  "image": "C:\\Windows\\system32\\services.exe",
+  "pid": "744",
+  "sha256": null,
+  "redacted": false,
+  "detail": {
+    "key": "HKLM\\System\\CurrentControlSet\\Services\\EdrTelemetryTest",
+    "source": "etw,sysmon",
+    "value_name": "Start",
+    "process_start_time": "2026-11-30T13:32:10.251Z"
+  },
+  "received_at": "2026-11-30 13:34:38.568953"
+}

@@ -1,0 +1,21 @@
+{
+  "id": 52772,
+  "endpoint": "LIN-ROCKY10-ARM",
+  "at": "2026-11-27 15:04:51.180000",
+  "kind": "process_tampering",
+  "action": null,
+  "subject": "/usr/bin/sleep",
+  "body": "process_vm_writev",
+  "account": "root",
+  "image": "/usr/bin/sleep",
+  "pid": null,
+  "sha256": null,
+  "redacted": false,
+  "detail": {
+    "source_pid": 1256960,
+    "target_pid": 1256967,
+    "tamper_type": "process_vm_writev",
+    "source_image": "/usr/bin/python3.12"
+  },
+  "received_at": "2026-11-27 15:05:13.243132"
+}

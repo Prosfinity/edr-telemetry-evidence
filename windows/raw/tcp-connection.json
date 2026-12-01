@@ -1,0 +1,22 @@
+{
+  "id": 170985,
+  "endpoint": "WIN-LAB-1",
+  "at": "2026-11-30 13:33:29.530000",
+  "kind": "network_connection",
+  "action": null,
+  "subject": "172.178.240.163:443",
+  "body": "outbound",
+  "account": null,
+  "image": "C:\\Windows\\System32\\WerFault.exe",
+  "pid": "736",
+  "sha256": null,
+  "redacted": false,
+  "detail": {
+    "source": "etw",
+    "protocol": "tcp",
+    "direction": "outbound",
+    "remote_ip": "172.178.240.163",
+    "remote_port": 443
+  },
+  "received_at": "2026-11-30 13:34:38.568953"
+}

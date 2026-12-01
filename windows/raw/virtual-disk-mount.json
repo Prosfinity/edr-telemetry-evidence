@@ -1,0 +1,21 @@
+{
+  "id": 138270,
+  "endpoint": "WIN-LAB-2",
+  "at": "2026-11-30 04:28:25.079000",
+  "kind": "disk_mount",
+  "action": "mounted",
+  "subject": "C:\\build\\probe1130.vhdx",
+  "body": "vhdx",
+  "account": null,
+  "image": null,
+  "pid": null,
+  "sha256": null,
+  "redacted": false,
+  "detail": {
+    "path": "C:\\build\\probe1130.vhdx",
+    "source": "etw,sysmon",
+    "image_type": "vhdx",
+    "disk_number": 1
+  },
+  "received_at": "2026-11-30 04:30:36.898279"
+}

@@ -1,0 +1,21 @@
+{
+  "id": 45092,
+  "endpoint": "LIN-DEBIAN12",
+  "at": "2026-11-30 13:56:19.821000",
+  "path": "/home/labuser/b174/localmodel/dist/arm64/local-model/_internal/scipy/linalg/_decomp_lu_cython.cpython-312-aarch64-linux-gnu.so",
+  "file_name": "_decomp_lu_cython.cpython-312-aarch64-linux-gnu.so",
+  "sha256": "b21a40c170c6b613a140149382a8545f7b2633b569aad33fb8ef77acb846328c",
+  "size": 217048,
+  "writer": "/usr/bin/tar",
+  "writer_pid": 308739,
+  "writer_command_line": "tar xzf s.tgz",
+  "zone_id": null,
+  "origin_url": null,
+  "referrer_url": null,
+  "origin_host": null,
+  "redacted": false,
+  "extra": {
+    "true_type": "elf"
+  },
+  "received_at": "2026-11-30 14:01:10.193536"
+}

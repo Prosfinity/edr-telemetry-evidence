@@ -1,0 +1,21 @@
+{
+  "id": 171056,
+  "endpoint": "WIN-LAB-1",
+  "at": "2026-11-30 13:33:32.843000",
+  "kind": "dns_query",
+  "action": null,
+  "subject": "example.org",
+  "body": "172.66.157.237, 104.20.26.136",
+  "account": null,
+  "image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+  "pid": "3572",
+  "sha256": null,
+  "redacted": false,
+  "detail": {
+    "source": "etw",
+    "status": 0,
+    "query_name": "example.org",
+    "query_type": "A"
+  },
+  "received_at": "2026-11-30 13:34:38.568953"
+}

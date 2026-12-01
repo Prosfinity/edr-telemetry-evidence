@@ -1,0 +1,21 @@
+{
+  "id": 63601,
+  "endpoint": "WIN-LAB-2",
+  "at": "2026-11-28 06:45:20.389000",
+  "kind": "usb",
+  "action": "removed",
+  "subject": "SANDISK 3.2GEN1",
+  "body": null,
+  "account": null,
+  "image": null,
+  "pid": null,
+  "sha256": null,
+  "redacted": false,
+  "detail": {
+    "name": "SANDISK 3.2GEN1",
+    "serial": "<redacted>",
+    "vendor": "USB",
+    "device_id": "USBSTOR\\DISK&VEN__USB&PROD__SANDISK_3.2GEN1&REV_1.00\\<serial>&0"
+  },
+  "received_at": "2026-11-28 07:16:08.314019"
+}

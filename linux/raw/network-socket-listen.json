@@ -1,0 +1,91 @@
+{
+  "endpoint": "LIN-ROCKY10-ARM",
+  "report": "security_posture",
+  "section": "observed.listening_ports",
+  "listening": [
+    {
+      "port": 22,
+      "service": null,
+      "severity": null,
+      "binds": [
+        "0.0.0.0",
+        "::"
+      ],
+      "processes": [
+        "sshd"
+      ],
+      "activated_processes": [],
+      "loopback_only": false
+    },
+    {
+      "port": 111,
+      "service": null,
+      "severity": null,
+      "binds": [
+        "0.0.0.0",
+        "::"
+      ],
+      "processes": [
+        "systemd"
+      ],
+      "activated_processes": [
+        "rpcbind"
+      ],
+      "loopback_only": false
+    },
+    {
+      "port": 323,
+      "service": null,
+      "severity": null,
+      "binds": [
+        "127.0.0.1",
+        "::1"
+      ],
+      "processes": [
+        "chronyd"
+      ],
+      "activated_processes": [],
+      "loopback_only": true
+    },
+    {
+      "port": 814,
+      "service": null,
+      "severity": null,
+      "binds": [
+        "127.0.0.1"
+      ],
+      "processes": [
+        "rpc.statd"
+      ],
+      "activated_processes": [],
+      "loopback_only": true
+    },
+    {
+      "port": 2049,
+      "service": null,
+      "severity": null,
+      "binds": [
+        "0.0.0.0",
+        "::"
+      ],
+      "processes": [],
+      "activated_processes": [],
+      "loopback_only": false
+    },
+    {
+      "port": 8201,
+      "service": null,
+      "severity": null,
+      "binds": [
+        "127.0.0.1"
+      ],
+      "processes": [
+        "aishieldnet-loc"
+      ],
+      "activated_processes": [],
+      "loopback_only": true
+    }
+  ],
+  "listening_count": 17,
+  "collected_at_utc": "2026-11-30 14:55:41"
+}

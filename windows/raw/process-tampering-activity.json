@@ -1,0 +1,18 @@
+{
+  "id": 127012,
+  "endpoint": "WIN-LAB-2",
+  "at": "2026-11-30 01:36:40.568000",
+  "kind": "process_tampering",
+  "action": null,
+  "subject": "C:\\Windows\\System32\\SecurityHealth\\10.0.29680.1000-0\\SecurityHealthHost.exe",
+  "body": "Image is locked for access",
+  "account": "WIN-LAB-2\\labuser2",
+  "image": "C:\\Windows\\System32\\SecurityHealth\\10.0.29680.1000-0\\SecurityHealthHost.exe",
+  "pid": "5880",
+  "sha256": null,
+  "redacted": false,
+  "detail": {
+    "tamper_type": "Image is locked for access"
+  },
+  "received_at": "2026-11-30 01:38:13.156365"
+}

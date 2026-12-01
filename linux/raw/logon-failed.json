@@ -1,0 +1,30 @@
+{
+  "id": 668,
+  "endpoint": "LIN-ROCKY10-X64",
+  "at": "2026-11-27 02:04:52.935000",
+  "os": "linux",
+  "event_id": 4625,
+  "operation": "logon-failed",
+  "kind": "ssh",
+  "account": "svc_backup",
+  "by_account": null,
+  "source_address": "::1",
+  "source_port": null,
+  "workstation": null,
+  "target_server": null,
+  "process": null,
+  "terminal": null,
+  "count": 3,
+  "extra": {
+    "users": [
+      "svc_backup"
+    ],
+    "window_end": "2026-11-27 02:04:52.935",
+    "window_start": "2026-11-27 02:04:00.000",
+    "auth_failures": 0,
+    "failed_logins": 3,
+    "block_succeeded": null,
+    "blocked_by_rule": null
+  },
+  "received_at": "2026-11-27 02:08:27.946827"
+}

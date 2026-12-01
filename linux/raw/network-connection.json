@@ -1,0 +1,15 @@
+{
+  "id": 316316,
+  "endpoint": "LIN-ROCKY10-ARM",
+  "remote_ip": "104.20.23.154",
+  "remote_port": 443,
+  "process": "curl",
+  "is_private": false,
+  "collapsed": false,
+  "count": 4,
+  "first_seen": "2026-11-30 12:28:38.596",
+  "last_seen": "2026-11-30 15:29:37.424",
+  "bytes_sent": 3769,
+  "bytes_received": 12977,
+  "protocol": null
+}

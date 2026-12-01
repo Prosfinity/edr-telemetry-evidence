@@ -1,0 +1,22 @@
+{
+  "id": 171011,
+  "endpoint": "WIN-LAB-1",
+  "at": "2026-11-30 13:33:30.002000",
+  "kind": "persistence_change",
+  "action": "added",
+  "subject": "EdrTelemetryTest",
+  "body": null,
+  "account": "NT AUTHORITY\\SYSTEM",
+  "image": null,
+  "pid": null,
+  "sha256": null,
+  "redacted": false,
+  "detail": {
+    "name": "EdrTelemetryTest",
+    "path": "C:\\Windows\\System32\\Tasks\\EdrTelemetryTest",
+    "type": "scheduled_task",
+    "account": "NT AUTHORITY\\SYSTEM",
+    "by_image": "C:\\Windows\\system32\\svchost.exe"
+  },
+  "received_at": "2026-11-30 13:34:38.568953"
+}

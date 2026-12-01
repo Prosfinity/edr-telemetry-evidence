@@ -1,0 +1,19 @@
+{
+  "id": 170983,
+  "endpoint": "WIN-LAB-1",
+  "at": "2026-11-30 13:33:29.464000",
+  "kind": "registry",
+  "action": "delete",
+  "subject": "HKU\\S-1-5-21-<machine>-1002\\Software\\EdrTelemetryTest",
+  "body": null,
+  "account": "WIN-LAB-1\\labuser",
+  "image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+  "pid": "3572",
+  "sha256": null,
+  "redacted": false,
+  "detail": {
+    "key": "HKU\\S-1-5-21-<machine>-1002\\Software\\EdrTelemetryTest",
+    "source": "etw"
+  },
+  "received_at": "2026-11-30 13:34:38.568953"
+}

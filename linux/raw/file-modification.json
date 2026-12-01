@@ -1,0 +1,44 @@
+[
+  {
+    "id": 47828,
+    "endpoint": "LIN-DEBIAN12",
+    "at": "2026-12-01 01:39:41.526000",
+    "path": "/tmp/edrmod.sh",
+    "file_name": "edrmod.sh",
+    "sha256": "024507c705859e4f1ddc549d8e57bee56d312c46b0187b7c7706c347dbdd5b41",
+    "size": 31,
+    "writer": "/usr/bin/dash",
+    "writer_pid": 437892,
+    "writer_command_line": "sh -c date -u +\"modexisting %FT%T.%3NZ\"; echo \"echo 3\" >> /tmp/edrmod.sh; sha256sum /tmp/edrmod.sh; stat -c \"%s %w %y\" /tmp/edrmod.sh",
+    "zone_id": null,
+    "origin_url": null,
+    "referrer_url": null,
+    "origin_host": null,
+    "redacted": false,
+    "extra": {
+      "true_type": "script"
+    },
+    "received_at": "2026-12-01 01:42:43.501067"
+  },
+  {
+    "id": 47826,
+    "endpoint": "LIN-DEBIAN12",
+    "at": "2026-12-01 01:33:35.766000",
+    "path": "/tmp/edrmod.sh",
+    "file_name": "edrmod.sh",
+    "sha256": "ec5f9fd32e28ae1f63d89dabf47f41a7cee473128b9529afe483768a1c15f6eb",
+    "size": 24,
+    "writer": "/usr/bin/dash",
+    "writer_pid": 436887,
+    "writer_command_line": "sh -c cd /tmp; cp /bin/true ./edrmodbin; sleep 6; date -u +\"binappend %FT%T.%3NZ\"; cat /bin/echo >> ./edrmodbin; sleep 3; date -u +\"binoverwrite %FT%T.%3NZ\"; cat /bin/ls > ./edrmodbin; sleep 2; printf \"#!/bin/sh\\necho 1\\n\" > ./edrmod.sh; chmod +x edrmod.sh; sleep 6; date -u +\"shappend %FT%T.%3NZ\"; echo \"echo 2\" >> ./edrmod.sh; dpkg -l aishieldnet-agent | tail -1 | awk \"{print \\$3}\"",
+    "zone_id": null,
+    "origin_url": null,
+    "referrer_url": null,
+    "origin_host": null,
+    "redacted": false,
+    "extra": {
+      "true_type": "script"
+    },
+    "received_at": "2026-12-01 01:36:39.138719"
+  }
+]
