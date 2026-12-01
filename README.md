@@ -2,9 +2,9 @@
 
 Evidence for [tsale/EDR-Telemetry#231](https://github.com/tsale/EDR-Telemetry/pull/231) (AIShieldNet by Prosfinity), following the [direct-test checklist](https://www.edr-telemetry.com/contribute#evidence-requirements).
 
-- [Windows rows](windows/README.md) — one section per claimed row: test action, UTC time, endpoint, OS build, agent build at that time, policy, event source, table, Portal query and window, observed fields, rationale, and the sanitized raw record.
-- [Linux rows](linux/README.md) — the same for Linux.
-- [Rows proposed as No](../no-findings.md) — sources, queries, window and endpoints searched.
+- [Windows rows](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/README.md) — one section per claimed row: test action, UTC time, endpoint, OS build, agent build at that time, policy, event source, table, Portal query and window, observed fields, rationale, and the sanitized raw record.
+- [Linux rows](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/linux/README.md) — the same for Linux.
+- [Rows proposed as No](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/no-findings.md) — sources, queries, window and endpoints searched.
 
 ## Endpoints
 

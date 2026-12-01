@@ -1,6 +1,6 @@
 # Windows — evidence per row
 
-All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Record ids are the production ids in the vendor lab tenant and can be rechecked live on request.
+All times UTC. Every row links to its sanitized raw record in [raw/](https://github.com/Prosfinity/edr-telemetry-evidence/tree/main/windows/raw). Record ids are the production ids in the vendor lab tenant and can be rechecked live on request.
 
 | Sub-Category | Status | Endpoint | Event time (UTC) |
 |---|---|---|---|
@@ -54,13 +54,13 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | [WmiEventFilter](#wmieventfilter) | Partially | WIN-LAB-2 | 2026-11-30 04:28:25.442 |
 | [BITS Jobs Activity](#bits-jobs-activity) | Via EventLogs | WIN-LAB-2 | 2026-11-30 11:35:56.489 |
 | [Script-Block Activity](#script-block-activity) | Partially | WIN-LAB-1 | 2026-11-30 13:33:30.202 |
-| [Win32 API Telemetry](../no-findings.md) | No | — | — |
-| [Process Call Stacks](../no-findings.md) | No | — | — |
-| [File Opened](../no-findings.md) | No | — | — |
-| [File Modification](../no-findings.md) | No | — | — |
-| [URL](../no-findings.md) | No | — | — |
-| [JA3/JA3s](../no-findings.md) | No | — | — |
-| [Driver Modification](../no-findings.md) | No | — | — |
+| [Win32 API Telemetry](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/no-findings.md) | No | — | — |
+| [Process Call Stacks](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/no-findings.md) | No | — | — |
+| [File Opened](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/no-findings.md) | No | — | — |
+| [File Modification](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/no-findings.md) | No | — | — |
+| [URL](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/no-findings.md) | No | — | — |
+| [JA3/JA3s](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/no-findings.md) | No | — | — |
+| [Driver Modification](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/no-findings.md) | No | — | — |
 
 ### Process Creation
 
@@ -73,7 +73,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent ETW session (Microsoft-Windows-Kernel-Process) |
-| Table (raw export) | `hunt_process_launch` — [process-creation.json](raw/process-creation.json) |
+| Table (raw export) | `hunt_process_launch` — [process-creation.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/process-creation.json) |
 | Portal query | Search › WIN-LAB-1 › Process launches › window 2026-11-30 13:28 – 13:43 UTC |
 | Time to searchable | 71 s |
 | Observed fields | `image` = `"C:\\Program Files\\WindowsApps\\Microsoft.WindowsNotepad_11.2609.11.0_x64__8wekyb3d8bbwe\\Notepad\\Notepad.exe"`<br>`command_line` = `"\"C:\\Windows\\system32\\notepad.exe\""`<br>`sha256` = `"9e72114b5cc0a587cea8a8336f15b17fe321bd026fb96a12aa6ac4ab6f52065c"`<br>`md5` = `"a30943e4ae325e084793e580a6ed0552"`<br>`account` = `"WIN-LAB-1\\labuser"` |
@@ -90,7 +90,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent ETW session (Kernel-Process) |
-| Table (raw export) | `hunt_event` — [process-termination.json](raw/process-termination.json) |
+| Table (raw export) | `hunt_event` — [process-termination.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/process-termination.json) |
 | Portal query | Search › WIN-LAB-1 › Activity › process_end › window 2026-11-30 13:28 – 13:43 UTC |
 | Time to searchable | 69 s |
 | Observed fields | `subject` = `"C:\\Program Files\\WindowsApps\\Microsoft.WindowsNotepad_11.2609.11.0_x64__8wekyb3d8bbwe\\Notepad\\Notepad.exe"`<br>`pid` = `"5032"`<br>`detail.exit_code` = `4294967295`<br>`detail.source` = `"etw"` |
@@ -107,7 +107,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Sysmon Event ID 10 (read from the Sysmon log) |
-| Table (raw export) | `hunt_event` — [process-access.json](raw/process-access.json) |
+| Table (raw export) | `hunt_event` — [process-access.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/process-access.json) |
 | Portal query | Search › WIN-LAB-1 › Activity › process_access › window 2026-11-30 12:48 – 13:03 UTC |
 | Time to searchable | 56 s |
 | Observed fields | `image` = `"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"`<br>`detail.target_image` = `"C:\\Windows\\system32\\schtasks.exe"`<br>`detail.access` = `"0x1fffff"` |
@@ -124,7 +124,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent ETW session (Kernel-Process image load) |
-| Table (raw export) | `hunt_event` — [image-library-loaded.json](raw/image-library-loaded.json) |
+| Table (raw export) | `hunt_event` — [image-library-loaded.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/image-library-loaded.json) |
 | Portal query | Search › WIN-LAB-1 › Activity › image_load › window 2026-11-30 13:28 – 13:43 UTC |
 | Time to searchable | 1 s |
 | Observed fields | `image` = `"C:\\Program Files\\WindowsApps\\Microsoft.WindowsNotepad_11.2609.11.0_x64__8wekyb3d8bbwe\\Notepad\\Notepad.exe"`<br>`subject` = `"C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.2_2.7.0.0_x64__8wekyb3d8bbwe\\Microsoft.UI.Windowing.Core.dll"`<br>`detail.source` = `"etw"` |
@@ -141,7 +141,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.145 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Sysmon Event ID 8 |
-| Table (raw export) | `hunt_event` — [remote-thread-creation.json](raw/remote-thread-creation.json) |
+| Table (raw export) | `hunt_event` — [remote-thread-creation.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/remote-thread-creation.json) |
 | Portal query | Search › WIN-LAB-1 › Activity › remote_thread › window 2026-11-29 09:23 – 09:38 UTC |
 | Time to searchable | 13 s |
 | Observed fields | `image` = `"C:\\Program Files\\OpenSSH\\sshd-session.exe"`<br>`detail.target_image` = `"<unknown process>"` |
@@ -158,7 +158,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.155 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Sysmon Event ID 25 |
-| Table (raw export) | `hunt_event` — [process-tampering-activity.json](raw/process-tampering-activity.json) |
+| Table (raw export) | `hunt_event` — [process-tampering-activity.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/process-tampering-activity.json) |
 | Portal query | Search › WIN-LAB-2 › Activity › process_tampering › window 2026-11-30 01:31 – 01:46 UTC |
 | Time to searchable | 93 s |
 | Observed fields | `image` = `"C:\\Windows\\System32\\SecurityHealth\\10.0.29680.1000-0\\SecurityHealthHost.exe"`<br>`detail` = `{"tamper_type": "Image is locked for access"}` |
@@ -175,7 +175,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent ETW session (Kernel-File) |
-| Table (raw export) | `hunt_file_written` — [file-creation.json](raw/file-creation.json) |
+| Table (raw export) | `hunt_file_written` — [file-creation.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/file-creation.json) |
 | Portal query | Search › WIN-LAB-1 › Files written › window 2026-11-30 13:28 – 13:43 UTC |
 | Time to searchable | 69 s |
 | Observed fields | `path` = `"C:\\Users\\labuser\\Documents\\edrtest\\edrtest.ps1"`<br>`writer` = `"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"`<br>`writer_command_line` = `"powershell  -NoProfile -ExecutionPolicy Bypass -File C:\\csq\\edrtest.ps1"` |
@@ -192,7 +192,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent ETW session (Kernel-File) |
-| Table (raw export) | `hunt_event` — [file-deletion.json](raw/file-deletion.json) |
+| Table (raw export) | `hunt_event` — [file-deletion.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/file-deletion.json) |
 | Portal query | Search › WIN-LAB-1 › Activity › file_delete › window 2026-11-30 13:28 – 13:43 UTC |
 | Time to searchable | 69 s |
 | Observed fields | `subject` = `"C:\\Users\\labuser\\Documents\\edrtest\\edrtest2.ps1"`<br>`image` = `"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"`<br>`detail` = `{"md5": "6c39db45ae760ef1d83eeca1a870877f", "source": "etw,sysmon", "archived": false, "is_executable": true, "target_filename": "C:\\Users\\labuser\\Documents\` |
@@ -209,7 +209,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent reading the NTFS USN change journal |
-| Table (raw export) | `hunt_event` — [file-renaming.json](raw/file-renaming.json) |
+| Table (raw export) | `hunt_event` — [file-renaming.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/file-renaming.json) |
 | Portal query | Search › WIN-LAB-1 › Activity › file_rename › window 2026-11-30 13:28 – 13:43 UTC |
 | Time to searchable | 68 s |
 | Observed fields | `subject` = `"C:\\Users\\labuser\\Documents\\edrtest\\edrtest2.ps1"`<br>`detail.old_path` = `"C:\\Users\\labuser\\Documents\\edrtest\\edrtest.ps1"` |
@@ -226,7 +226,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.157 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent ETW session (Kernel-Registry on the SAM keys) |
-| Table (raw export) | `hunt_event` — [local-account-creation.json](raw/local-account-creation.json) |
+| Table (raw export) | `hunt_event` — [local-account-creation.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/local-account-creation.json) |
 | Portal query | Search › WIN-LAB-1 › Activity › account_change › window 2026-11-30 14:56 – 15:11 UTC |
 | Time to searchable | 122 s |
 | Observed fields | `action` = `"created"`<br>`subject` = `"edrtelem157"`<br>`detail` = `{"source": "etw", "account": "edrtelem157", "by_user": "NT AUTHORITY\\SYSTEM"}` |
@@ -243,7 +243,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.157 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent ETW session (Kernel-Registry on the SAM keys) |
-| Table (raw export) | `hunt_event` — [local-account-modification.json](raw/local-account-modification.json) |
+| Table (raw export) | `hunt_event` — [local-account-modification.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/local-account-modification.json) |
 | Portal query | Search › WIN-LAB-1 › Activity › account_change › window 2026-11-30 14:56 – 15:11 UTC |
 | Time to searchable | 122 s |
 | Observed fields | `action` = `"changed"`<br>`subject` = `"rid 1036"` |
@@ -260,7 +260,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.157 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent ETW session (Kernel-Registry on the SAM keys) |
-| Table (raw export) | `hunt_event` — [local-account-deletion.json](raw/local-account-deletion.json) |
+| Table (raw export) | `hunt_event` — [local-account-deletion.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/local-account-deletion.json) |
 | Portal query | Search › WIN-LAB-1 › Activity › account_change › window 2026-11-30 14:56 – 15:11 UTC |
 | Time to searchable | 118 s |
 | Observed fields | `action` = `"deleted"`<br>`subject` = `"edrtelem157"` |
@@ -277,7 +277,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Security Event ID 4624 / OpenSSH log |
-| Table (raw export) | `hunt_sign_in` — [account-login.json](raw/account-login.json) |
+| Table (raw export) | `hunt_sign_in` — [account-login.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/account-login.json) |
 | Portal query | Search › WIN-LAB-1 › Sign-ins › window 2026-11-30 12:48 – 13:03 UTC |
 | Time to searchable | 9 s |
 | Observed fields | `operation` = `"logon"`<br>`account` = `"WIN-LAB-1\\labuser"`<br>`process` = `"C:\\Program Files\\OpenSSH\\sshd-session.exe"`<br>`source_address` = `"10.50.0.193"`<br>`event_id` = `4624` |
@@ -294,7 +294,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Security Event ID 4647/4634 |
-| Table (raw export) | `hunt_sign_in` — [account-logoff.json](raw/account-logoff.json) |
+| Table (raw export) | `hunt_sign_in` — [account-logoff.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/account-logoff.json) |
 | Portal query | Search › WIN-LAB-1 › Sign-ins › window 2026-11-30 13:26 – 13:41 UTC |
 | Time to searchable | 3 s |
 | Observed fields | `operation` = `"logoff"`<br>`account` = `"WIN-LAB-1\\labuser"`<br>`event_id` = `4647` |
@@ -311,7 +311,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent ETW session (Kernel-Network) |
-| Table (raw export) | `hunt_event` — [tcp-connection.json](raw/tcp-connection.json) |
+| Table (raw export) | `hunt_event` — [tcp-connection.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/tcp-connection.json) |
 | Portal query | Search › WIN-LAB-1 › Activity › network_connection › window 2026-11-30 13:28 – 13:43 UTC |
 | Time to searchable | 69 s |
 | Observed fields | `image` = `"C:\\Windows\\System32\\WerFault.exe"`<br>`detail.remote_ip` = `"172.178.240.163"`<br>`detail.remote_port` = `443`<br>`detail.protocol` = `"tcp"` |
@@ -328,7 +328,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent ETW session (Kernel-Network UDP sends) |
-| Table (raw export) | `hunt_event` — [udp-connection.json](raw/udp-connection.json) |
+| Table (raw export) | `hunt_event` — [udp-connection.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/udp-connection.json) |
 | Portal query | Search › WIN-LAB-1 › Activity › network_connection › window 2026-11-30 13:28 – 13:43 UTC |
 | Time to searchable | 66 s |
 | Observed fields | `image` = `"C:\\Windows\\System32\\nslookup.exe"`<br>`detail.remote_ip` = `"8.8.8.8"`<br>`detail.remote_port` = `53`<br>`detail.protocol` = `"udp"` |
@@ -345,7 +345,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent ETW session (Microsoft-Windows-DNS-Client) |
-| Table (raw export) | `hunt_event` — [dns-query.json](raw/dns-query.json) |
+| Table (raw export) | `hunt_event` — [dns-query.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/dns-query.json) |
 | Portal query | Search › WIN-LAB-1 › Activity › dns_query › window 2026-11-30 13:28 – 13:43 UTC |
 | Time to searchable | 66 s |
 | Observed fields | `subject` = `"example.org"`<br>`image` = `"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"`<br>`detail` = `{"source": "etw", "status": 0, "query_name": "example.org", "query_type": "A"}` |
@@ -362,7 +362,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.157 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent change-journal reader + Zone.Identifier stream |
-| Table (raw export) | `hunt_file_written` — [file-downloaded.json](raw/file-downloaded.json) |
+| Table (raw export) | `hunt_file_written` — [file-downloaded.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/file-downloaded.json) |
 | Portal query | Search › WIN-LAB-1 › Files written › window 2026-11-30 14:56 – 15:11 UTC |
 | Time to searchable | 140 s |
 | Observed fields | `path` = `"C:\\Users\\labuser\\Downloads\\7zr.exe"`<br>`sha256` = `"256feca8e274e5da655e2a284fabafd9f554365eb164862089dacd4e8276d282"`<br>`zone_id` = `"3"`<br>`origin_url` = `"https://www.7-zip.org/a/7zr.exe"` |
@@ -379,7 +379,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Sysmon hashes (agent computes MD5 only for launches Sysmon did not see) |
-| Table (raw export) | `hunt_process_launch` — [md5.json](raw/md5.json) |
+| Table (raw export) | `hunt_process_launch` — [md5.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/md5.json) |
 | Portal query | Search › WIN-LAB-1 › Process launches › window 2026-11-30 13:28 – 13:43 UTC |
 | Time to searchable | 71 s |
 | Observed fields | `md5` = `"a30943e4ae325e084793e580a6ed0552"` |
@@ -396,7 +396,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent |
-| Table (raw export) | `hunt_process_launch` — [sha.json](raw/sha.json) |
+| Table (raw export) | `hunt_process_launch` — [sha.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/sha.json) |
 | Portal query | Search › WIN-LAB-1 › Process launches › window 2026-11-30 13:28 – 13:43 UTC |
 | Time to searchable | 71 s |
 | Observed fields | `sha256` = `"9e72114b5cc0a587cea8a8336f15b17fe321bd026fb96a12aa6ac4ab6f52065c"` |
@@ -413,7 +413,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Sysmon hashes |
-| Table (raw export) | `hunt_process_launch` — [imphash.json](raw/imphash.json) |
+| Table (raw export) | `hunt_process_launch` — [imphash.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/imphash.json) |
 | Portal query | Search › WIN-LAB-1 › Process launches › window 2026-11-30 13:28 – 13:43 UTC |
 | Time to searchable | 71 s |
 | Observed fields | `imphash` = `"291277373f6983ee05fff2d2e7fd7868"` |
@@ -430,7 +430,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent ETW session (Kernel-Registry) |
-| Table (raw export) | `hunt_event` — [key-value-creation.json](raw/key-value-creation.json) |
+| Table (raw export) | `hunt_event` — [key-value-creation.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/key-value-creation.json) |
 | Portal query | Search › WIN-LAB-1 › Activity › registry › window 2026-11-30 13:28 – 13:43 UTC |
 | Time to searchable | 69 s |
 | Observed fields | `action` = `"create"`<br>`subject` = `"HKU\\S-1-5-21-<machine>-1002\\Software\\EdrTelemetryTest"`<br>`image` = `"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"`<br>`detail` = `{"key": "HKU\\S-1-5-21-<machine>-1002\\Software\\EdrTelemetryTest", "source": "etw"}` |
@@ -447,7 +447,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent ETW session (Kernel-Registry) |
-| Table (raw export) | `hunt_event` — [key-value-modification.json](raw/key-value-modification.json) |
+| Table (raw export) | `hunt_event` — [key-value-modification.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/key-value-modification.json) |
 | Portal query | Search › WIN-LAB-1 › Activity › registry › window 2026-11-30 13:28 – 13:43 UTC |
 | Time to searchable | 69 s |
 | Observed fields | `action` = `"set"`<br>`subject` = `"HKU\\S-1-5-21-<machine>-1002\\Software\\EdrTelemetryTest\\Value"`<br>`image` = `"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"`<br>`detail` = `{"key": "HKU\\S-1-5-21-<machine>-1002\\Software\\EdrTelemetryTest", "source": "etw", "value_name": "Value"}` |
@@ -464,7 +464,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent ETW session (Kernel-Registry) |
-| Table (raw export) | `hunt_event` — [key-value-deletion.json](raw/key-value-deletion.json) |
+| Table (raw export) | `hunt_event` — [key-value-deletion.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/key-value-deletion.json) |
 | Portal query | Search › WIN-LAB-1 › Activity › registry › window 2026-11-30 13:28 – 13:43 UTC |
 | Time to searchable | 69 s |
 | Observed fields | `action` = `"delete"`<br>`subject` = `"HKU\\S-1-5-21-<machine>-1002\\Software\\EdrTelemetryTest"`<br>`image` = `"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"`<br>`detail` = `{"key": "HKU\\S-1-5-21-<machine>-1002\\Software\\EdrTelemetryTest", "source": "etw"}` |
@@ -481,7 +481,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent persistence inventory + Kernel-Registry (TaskCache) |
-| Table (raw export) | `hunt_event` — [scheduled-task-creation.json](raw/scheduled-task-creation.json) |
+| Table (raw export) | `hunt_event` — [scheduled-task-creation.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/scheduled-task-creation.json) |
 | Portal query | Search › WIN-LAB-1 › Activity › persistence_change › window 2026-11-30 13:28 – 13:43 UTC |
 | Time to searchable | 69 s |
 | Observed fields | `action` = `"added"`<br>`subject` = `"EdrTelemetryTest"`<br>`detail` = `{"name": "EdrTelemetryTest", "path": "C:\\Windows\\System32\\Tasks\\EdrTelemetryTest", "type": "scheduled_task", "account": "NT AUTHORITY\\SYSTEM", "by_image": ` |
@@ -498,7 +498,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent ETW session (Kernel-Registry on TaskCache) |
-| Table (raw export) | `hunt_event` — [scheduled-task-modification.json](raw/scheduled-task-modification.json) |
+| Table (raw export) | `hunt_event` — [scheduled-task-modification.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/scheduled-task-modification.json) |
 | Portal query | Search › WIN-LAB-1 › Activity › registry › window 2026-11-30 13:28 – 13:43 UTC |
 | Time to searchable | 69 s |
 | Observed fields | `action` = `"set"`<br>`subject` = `"HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Schedule\\TaskCache\\Tree\\EdrTelemetryTest\\Id"`<br>`image` = `"C:\\Windows\\System32\\svchost.exe"` |
@@ -515,7 +515,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent ETW session (Kernel-Registry on TaskCache) + inventory |
-| Table (raw export) | `hunt_event` — [scheduled-task-deletion.json](raw/scheduled-task-deletion.json) |
+| Table (raw export) | `hunt_event` — [scheduled-task-deletion.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/scheduled-task-deletion.json) |
 | Portal query | Search › WIN-LAB-1 › Activity › registry › window 2026-11-30 13:28 – 13:43 UTC |
 | Time to searchable | 68 s |
 | Observed fields | `action` = `"delete"`<br>`subject` = `"HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Schedule\\TaskCache\\Tree\\EdrTelemetryTest"`<br>`image` = `"C:\\Windows\\System32\\svchost.exe"` |
@@ -532,7 +532,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent persistence inventory + Kernel-Registry |
-| Table (raw export) | `hunt_event` — [service-creation.json](raw/service-creation.json) |
+| Table (raw export) | `hunt_event` — [service-creation.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/service-creation.json) |
 | Portal query | Search › WIN-LAB-1 › Activity › persistence_change › window 2026-11-30 13:28 – 13:43 UTC |
 | Time to searchable | 68 s |
 | Observed fields | `action` = `"added"`<br>`subject` = `"EdrTelemetryTest"`<br>`detail` = `{"name": "EdrTelemetryTest", "path": "C:\\Windows\\System32\\cmd.exe", "type": "service", "account": "LocalSystem", "signature_status": "unsigned"}` |
@@ -549,7 +549,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent ETW session (Kernel-Registry) |
-| Table (raw export) | `hunt_event` — [service-modification.json](raw/service-modification.json) |
+| Table (raw export) | `hunt_event` — [service-modification.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/service-modification.json) |
 | Portal query | Search › WIN-LAB-1 › Activity › registry › window 2026-11-30 13:28 – 13:43 UTC |
 | Time to searchable | 68 s |
 | Observed fields | `action` = `"set"`<br>`subject` = `"HKLM\\System\\CurrentControlSet\\Services\\EdrTelemetryTest\\Start"`<br>`image` = `"C:\\Windows\\system32\\services.exe"` |
@@ -566,7 +566,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent ETW session (Kernel-Registry) |
-| Table (raw export) | `hunt_event` — [service-deletion.json](raw/service-deletion.json) |
+| Table (raw export) | `hunt_event` — [service-deletion.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/service-deletion.json) |
 | Portal query | Search › WIN-LAB-1 › Activity › registry › window 2026-11-30 13:28 – 13:43 UTC |
 | Time to searchable | 68 s |
 | Observed fields | `action` = `"delete"`<br>`subject` = `"HKLM\\System\\CurrentControlSet\\Services\\EdrTelemetryTest"`<br>`image` = `"C:\\Windows\\System32\\services.exe"` |
@@ -583,7 +583,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent ETW session (Kernel-Process image loads into System) |
-| Table (raw export) | `hunt_event` — [driver-loaded.json](raw/driver-loaded.json) |
+| Table (raw export) | `hunt_event` — [driver-loaded.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/driver-loaded.json) |
 | Portal query | Search › WIN-LAB-2 › Activity › driver_load › window 2026-11-30 04:23 – 04:38 UTC |
 | Time to searchable | 139 s |
 | Observed fields | `action` = `"loaded"`<br>`subject` = `"C:\\Windows\\System32\\drivers\\filetrace.sys"`<br>`sha256` = `"68eb0d4eab9633988d8e2253865b8e42d7e3e8aeda3fe1d3da17e91f6f6339bf"` |
@@ -600,7 +600,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent ETW session (Kernel-Process) |
-| Table (raw export) | `hunt_event` — [driver-unloaded.json](raw/driver-unloaded.json) |
+| Table (raw export) | `hunt_event` — [driver-unloaded.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/driver-unloaded.json) |
 | Portal query | Search › WIN-LAB-2 › Activity › driver_load › window 2026-11-30 04:23 – 04:38 UTC |
 | Time to searchable | 134 s |
 | Observed fields | `action` = `"unloaded"`<br>`subject` = `"C:\\WINDOWS\\system32\\drivers\\filetrace.sys"` |
@@ -617,7 +617,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent ETW session (Microsoft-Windows-VHDMP) |
-| Table (raw export) | `hunt_event` — [virtual-disk-mount.json](raw/virtual-disk-mount.json) |
+| Table (raw export) | `hunt_event` — [virtual-disk-mount.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/virtual-disk-mount.json) |
 | Portal query | Search › WIN-LAB-2 › Activity › disk_mount › window 2026-11-30 04:23 – 04:38 UTC |
 | Time to searchable | 132 s |
 | Observed fields | `action` = `"mounted"`<br>`subject` = `"C:\\build\\probe1130.vhdx"`<br>`detail` = `{"path": "C:\\build\\probe1130.vhdx", "source": "etw,sysmon", "image_type": "vhdx", "disk_number": 1}` |
@@ -634,7 +634,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.141 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent WMI device watcher |
-| Table (raw export) | `hunt_event` — [usb-device-mount.json](raw/usb-device-mount.json) |
+| Table (raw export) | `hunt_event` — [usb-device-mount.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/usb-device-mount.json) |
 | Portal query | Search › WIN-LAB-2 › Activity › usb › window 2026-11-28 06:31 – 06:46 UTC |
 | Time to searchable | 437 s |
 | Observed fields | `action` = `"connected"`<br>`subject` = `"SANDISK 3.2GEN1"`<br>`detail` = `{"name": "SANDISK 3.2GEN1", "serial": "<redacted>", "vendor": "USB", "device_id": "USBSTOR\\DISK&VEN__USB&PROD__SANDISK_3.2GEN1&REV_1.00\\<serial>&0"}` |
@@ -651,7 +651,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.141 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent WMI device watcher |
-| Table (raw export) | `hunt_event` — [usb-device-unmount.json](raw/usb-device-unmount.json) |
+| Table (raw export) | `hunt_event` — [usb-device-unmount.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/usb-device-unmount.json) |
 | Portal query | Search › WIN-LAB-2 › Activity › usb › window 2026-11-28 06:40 – 06:55 UTC |
 | Time to searchable | 1848 s |
 | Observed fields | `action` = `"removed"`<br>`subject` = `"SANDISK 3.2GEN1"`<br>`detail` = `{"name": "SANDISK 3.2GEN1", "serial": "<redacted>", "vendor": "USB", "device_id": "USBSTOR\\DISK&VEN__USB&PROD__SANDISK_3.2GEN1&REV_1.00\\<serial>&0"}` |
@@ -668,7 +668,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.137 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent file watch on local policy files + System log for domain policy |
-| Table (raw export) | `hunt_event` — [group-policy-modification.json](raw/group-policy-modification.json) |
+| Table (raw export) | `hunt_event` — [group-policy-modification.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/group-policy-modification.json) |
 | Portal query | Search › WIN-LAB-3 › Activity › gpo_change › window 2026-11-27 13:37 – 13:52 UTC |
 | Time to searchable | 631 s |
 | Observed fields | `subject` = `"local_policy_file all"`<br>`detail` = `{"scope": "all", "detail": "C:\\Windows\\system32\\GroupPolicy\\gpt.ini", "source": "local_policy_file"}` |
@@ -685,7 +685,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.138 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Sysmon Event ID 1 command line |
-| Table (raw export) | `hunt_event` — [volume-shadow-copy-deletion.json](raw/volume-shadow-copy-deletion.json) |
+| Table (raw export) | `hunt_event` — [volume-shadow-copy-deletion.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/volume-shadow-copy-deletion.json) |
 | Portal query | Search › WIN-LAB-3 › Activity › vss_delete › window 2026-11-27 15:15 – 15:30 UTC |
 | Time to searchable | 1743 s |
 | Observed fields | `subject` = `"C:\\Windows\\System32\\vssadmin.exe"`<br>`image` = `"C:\\Windows\\System32\\vssadmin.exe"`<br>`detail` = `{"method": "vssadmin", "parent_image": "C:\\Windows\\System32\\cmd.exe"}` |
@@ -702,7 +702,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Sysmon Event ID 17 |
-| Table (raw export) | `hunt_event` — [pipe-creation.json](raw/pipe-creation.json) |
+| Table (raw export) | `hunt_event` — [pipe-creation.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/pipe-creation.json) |
 | Portal query | Search › WIN-LAB-2 › Activity › named_pipe › window 2026-11-30 12:08 – 12:23 UTC |
 | Time to searchable | 133 s |
 | Observed fields | `action` = `"create"`<br>`subject` = `"\\dotnet-diagnostic-20176"`<br>`image` = `"C:\\ProgramData\\AIShieldNet\\protected\\svc-64b7d364c105.exe"` |
@@ -719,7 +719,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Sysmon Event ID 18 |
-| Table (raw export) | `hunt_event` — [pipe-connection.json](raw/pipe-connection.json) |
+| Table (raw export) | `hunt_event` — [pipe-connection.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/pipe-connection.json) |
 | Portal query | Search › WIN-LAB-2 › Activity › named_pipe › window 2026-11-30 10:05 – 10:20 UTC |
 | Time to searchable | 67 s |
 | Observed fields | `action` = `"connect"`<br>`subject` = `"\\MsFteWds"`<br>`image` = `"C:\\WINDOWS\\SystemApps\\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\\SearchHost.exe"` |
@@ -736,7 +736,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.157 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent lifecycle report to the server |
-| Table (raw export) | `endpoint_lifecycle_event` — [agent-start.json](raw/agent-start.json) |
+| Table (raw export) | `endpoint_lifecycle_event` — [agent-start.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/agent-start.json) |
 | Portal query | Search › WIN-LAB-1 › Endpoint › Agent events › window 2026-11-30 14:34 – 14:49 UTC |
 | Time to searchable | n/a |
 | Observed fields | `event` = `"update"`<br>`reason` = `"done"`<br>`detail` = `"2.2.156 -> 2.2.157"`<br>`occurred_at` = `"2026-11-30T14:39:40+00:00"` |
@@ -753,7 +753,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent lifecycle report to the server |
-| Table (raw export) | `endpoint_lifecycle_event` — [agent-stop.json](raw/agent-stop.json) |
+| Table (raw export) | `endpoint_lifecycle_event` — [agent-stop.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/agent-stop.json) |
 | Portal query | Search › WIN-LAB-1 › Endpoint › Agent events › window 2026-11-30 14:34 – 14:49 UTC |
 | Time to searchable | n/a |
 | Observed fields | `event` = `"update"`<br>`reason` = `"started"`<br>`detail` = `"2.2.156 -> 2.2.157"`<br>`occurred_at` = `"2026-11-30T14:39:34+00:00"` |
@@ -770,7 +770,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Server enrolment record |
-| Table (raw export) | `installation_token_endpoint` — [agent-install.json](raw/agent-install.json) |
+| Table (raw export) | `installation_token_endpoint` — [agent-install.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/agent-install.json) |
 | Portal query | Search › WIN-LAB-2 › Endpoint list (enrolment) › window 2026-11-30 14:55 – 15:10 UTC |
 | Time to searchable | n/a |
 | Observed fields | `first_used_at` = `"2026-07-27 14:53:50.262"`<br>`last_used_at` = `"2026-11-30 15:00:14.127"` |
@@ -787,7 +787,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent lifecycle report (tamper protection) |
-| Table (raw export) | `endpoint_lifecycle_event` — [agent-uninstall.json](raw/agent-uninstall.json) |
+| Table (raw export) | `endpoint_lifecycle_event` — [agent-uninstall.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/agent-uninstall.json) |
 | Portal query | Search › WIN-LAB-2 › Endpoint › Agent events › window 2026-11-30 13:50 – 14:05 UTC |
 | Time to searchable | n/a |
 | Observed fields | `event` = `"tamper"`<br>`reason` = `"token-accepted"`<br>`detail` = `"action=uninstall jti=<redacted> exp=<redacted>"` |
@@ -804,7 +804,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.157 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent presence ping |
-| Table (raw export) | `endpoint` — [agent-keep-alive.json](raw/agent-keep-alive.json) |
+| Table (raw export) | `endpoint` — [agent-keep-alive.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/agent-keep-alive.json) |
 | Portal query | Search › WIN-LAB-1 › Endpoint list (last seen) › window 2026-12-01 00:59 – 01:14 UTC |
 | Time to searchable | n/a |
 | Observed fields | `last_seen` = `"2026-12-01 01:04:22.000"` |
@@ -821,7 +821,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent lifecycle report |
-| Table (raw export) | `endpoint_lifecycle_event` — [agent-errors.json](raw/agent-errors.json) |
+| Table (raw export) | `endpoint_lifecycle_event` — [agent-errors.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/agent-errors.json) |
 | Portal query | Search › WIN-LAB-2 › Endpoint › Agent events › window 2026-11-30 13:50 – 14:05 UTC |
 | Time to searchable | n/a |
 | Observed fields | `event` = `"tamper"`<br>`reason` = `"token-accepted"`<br>`detail` = `"action=uninstall jti=<redacted> exp=<redacted>"` |
@@ -838,7 +838,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent ETW session (Microsoft-Windows-WMI-Activity 5861) |
-| Table (raw export) | `hunt_event` — [wmieventconsumertofilter.json](raw/wmieventconsumertofilter.json) |
+| Table (raw export) | `hunt_event` — [wmieventconsumertofilter.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/wmieventconsumertofilter.json) |
 | Portal query | Search › WIN-LAB-2 › Activity › wmi_event › window 2026-11-30 04:23 – 04:38 UTC |
 | Time to searchable | 131 s |
 | Observed fields | `subject` = `"CommandLineEventConsumer=\"ClaudeProbe1130\""`<br>`detail` = `{"filter": "ClaudeProbe1130", "source": "etw", "consumer": "CommandLineEventConsumer=\"ClaudeProbe1130\"", "wmi_kind": "binding", "event_namespace": "//./root/s` |
@@ -855,7 +855,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent ETW session (Microsoft-Windows-WMI-Activity 5861) |
-| Table (raw export) | `hunt_event` — [wmieventconsumer.json](raw/wmieventconsumer.json) |
+| Table (raw export) | `hunt_event` — [wmieventconsumer.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/wmieventconsumer.json) |
 | Portal query | Search › WIN-LAB-2 › Activity › wmi_event › window 2026-11-30 04:23 – 04:38 UTC |
 | Time to searchable | 131 s |
 | Observed fields | `subject` = `"CommandLineEventConsumer=\"ClaudeProbe1130\""`<br>`detail` = `{"filter": "ClaudeProbe1130", "source": "etw", "consumer": "CommandLineEventConsumer=\"ClaudeProbe1130\"", "wmi_kind": "binding", "event_namespace": "//./root/s` |
@@ -872,7 +872,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent ETW session (Microsoft-Windows-WMI-Activity 5861) |
-| Table (raw export) | `hunt_event` — [wmieventfilter.json](raw/wmieventfilter.json) |
+| Table (raw export) | `hunt_event` — [wmieventfilter.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/wmieventfilter.json) |
 | Portal query | Search › WIN-LAB-2 › Activity › wmi_event › window 2026-11-30 04:23 – 04:38 UTC |
 | Time to searchable | 131 s |
 | Observed fields | `subject` = `"CommandLineEventConsumer=\"ClaudeProbe1130\""`<br>`detail` = `{"filter": "ClaudeProbe1130", "source": "etw", "consumer": "CommandLineEventConsumer=\"ClaudeProbe1130\"", "wmi_kind": "binding", "event_namespace": "//./root/s` |
@@ -889,7 +889,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Microsoft-Windows-Bits-Client log |
-| Table (raw export) | `hunt_event` — [bits-jobs-activity.json](raw/bits-jobs-activity.json) |
+| Table (raw export) | `hunt_event` — [bits-jobs-activity.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/bits-jobs-activity.json) |
 | Portal query | Search › WIN-LAB-2 › Activity › bits_job › window 2026-11-30 11:30 – 11:45 UTC |
 | Time to searchable | 84 s |
 | Observed fields | `subject` = `"PreSignInSettingsConfigJSON"`<br>`detail` = `{"name": "PreSignInSettingsConfigJSON", "job_id": "3105cd73-bd82-4e67-af63-733185f96671"}` |
@@ -906,7 +906,7 @@ All times UTC. Every row links to its sanitized raw record in [raw/](raw/). Reco
 | Agent build at that time | 2.2.156 |
 | Policy | Default policy, Threat Hunting on |
 | Event source | Agent ETW session (Microsoft-Windows-PowerShell 4104) |
-| Table (raw export) | `hunt_event` — [script-block-activity.json](raw/script-block-activity.json) |
+| Table (raw export) | `hunt_event` — [script-block-activity.json](https://github.com/Prosfinity/edr-telemetry-evidence/blob/main/windows/raw/script-block-activity.json) |
 | Portal query | Search › WIN-LAB-1 › Activity › script_block › window 2026-11-30 13:28 – 13:43 UTC |
 | Time to searchable | 68 s |
 | Observed fields | `subject` = `"d7498679e2bc456d7fda6499ade136d56d6a4d4ec3204532301f2ba2cf17adb5"`<br>`body` = `"\r\n#requires -version 3.0\r\n\r\ntry { Microsoft.PowerShell.Core\\Set-StrictMode -Off } catch { }\r\n\r\n$script:MyModule = $MyInvocation.MyCommand.ScriptBloc`<br>`detail.source` = `"etw,sysmon"` |
